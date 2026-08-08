@@ -1,0 +1,42 @@
+# Python cache and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and package metadata
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*.token
+secrets/
+credentials/
+
+# Agent and local assistant instructions
+AGENTS.md
+agents.md
+**/AGENTS.md
+**/agents.md
+.agents/
+.codex/
+docs/superpowers/
+
+# Temporary PyInstaller files
+build/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
